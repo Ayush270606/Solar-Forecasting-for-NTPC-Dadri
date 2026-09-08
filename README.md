@@ -25,3 +25,5 @@ SolarCast/
 9. Open the provided link in any browser to use SolarCast.
 
 No installation, backend server, or additional setup is required. The application runs directly in the browser.
+
+https://dreamy-truffle-851e1a.netlify.app/
